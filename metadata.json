@@ -1,0 +1,5 @@
+{
+  "name": "QDashboard Admin",
+  "description": "A high-end, professional administrative dashboard featuring a dark theme, real-time metrics with Recharts, comprehensive CRUD modules for users and products, and persistent authentication.",
+  "requestFramePermissions": []
+}
